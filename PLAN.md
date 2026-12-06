@@ -155,7 +155,7 @@ Show both, clearly separated:
 5. **Door wording** — current set is a proposal; Martin said "maybe other doors,
    not sure yet".
 6. ~~**Public contact method**~~ **Resolved 2026-06-13**: option (c) — publish
-   `martingamsby@gmail.com` (a dedicated address, *not* the official CV one),
+   a dedicated address (*not* the official CV one),
    obfuscated. The literal address is **never written verbatim in this public
    repo**: pages show `martingamsby [à] gmail [point] com` and a tiny inline
    script reassembles a real `mailto:` in the browser from `data-` parts, so the
