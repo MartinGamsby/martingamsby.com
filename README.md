@@ -4,7 +4,7 @@ Martin Gamsby's unified bilingual personal site — Astro, deployed to GitHub Pa
 on every push to `main`.
 
 - **Plan & decisions**: [PLAN.md](PLAN.md)
-- **Agent instructions**: [CLAUDE.md](CLAUDE.md) · project knowledge in [wiki/](wiki/index.md)
+- **Agent instructions**: [CLAUDE.md](CLAUDE.md) · [NOTES.md](NOTES.md)
 
 ## Commands
 
@@ -25,4 +25,3 @@ helper for scaffolding the pair by hand.
 - `src/content/blog/{fr,en}/` — posts (twins share a `translationKey`)
 - `src/pages/[lang]/` — mirrored FR/EN routes (home, doors, blog, about, links)
 - `src/i18n/ui.ts` — UI strings + URL/base helpers
-- `wiki/` — agent-maintained project knowledge (Karpathy LLM-wiki pattern)

@@ -1,4 +1,4 @@
-// Tag-galaxy data ([[tag-galaxy]]): every reused tag becomes a star sized by how often
+// Tag-galaxy data: every reused tag becomes a star sized by how often
 // it's used and coloured by its dominant facet — derived entirely from post data at
 // build time (no separate config). The house tag is excluded (it's on every post) and
 // pure one-offs are dropped, so the galaxy shows the controlled, reused vocabulary.

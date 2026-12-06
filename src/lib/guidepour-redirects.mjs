@@ -19,7 +19,7 @@ import { fileURLToPath } from 'node:url';
 // alias must be UNIQUE across both languages — the 9 slugs that the FR book and
 // the (unprinted, mutable) EN book once shared were renamed on the EN side
 // (e.g. tesla -> nikola-tesla, web5 -> web-5-0). The build THROWS on any duplicate
-// alias, so a future collision can't ship silently. See wiki/concepts/guidepour-redirects.md.
+// alias, so a future collision can't ship silently.
 const EMIT_LANGS = ['fr', 'en'];
 
 function frontmatter(raw) {

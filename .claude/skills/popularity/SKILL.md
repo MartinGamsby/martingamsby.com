@@ -6,7 +6,7 @@ description: Read engagement numbers (X/Twitter views/likes, Typeshare, Medium, 
 # Popularity sweep
 
 Make the homepage stars reflect real reach. Each door ("gate") features the
-highest-scored post in its facet ([[featured-stars]]); `score = manual + Σ(sources ×
+highest-scored post in its facet; `score = manual + Σ(sources ×
 WEIGHTS)`. `tools/fetch-popularity.mjs` auto-fills the platforms with a free API
 (**YouTube** views/likes, **Bluesky**); everything else is login-walled and must be
 **read from the operator's logged-in browser** — that's this skill. You read engagement

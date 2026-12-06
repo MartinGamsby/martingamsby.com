@@ -1,4 +1,4 @@
-// Related posts for the per-post constellation ([[related-constellation]]).
+// Related posts for the per-post constellation.
 //
 // Relatedness is deterministic — the same "shared tags" signal the WriterHelper picker
 // uses to suggest tags, here turned into reader-facing navigation. A candidate is

@@ -7,7 +7,7 @@ export type Facet = Post['data']['facets'][number];
 
 // A facet maps to a home-gate colour bucket (the same hues the constellation uses):
 // fiction shows under the "book" gate, ideas has no dedicated colour so it takes the
-// neutral "everything" accent, the rest map 1:1. See [[doors-as-lenses]].
+// neutral "everything" accent, the rest map 1:1.
 export const FACET_GATE: Record<Facet, Gate> = {
   dev: 'dev',
   physics: 'physics',

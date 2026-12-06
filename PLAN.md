@@ -37,7 +37,7 @@ hatch. A post can carry several facets at once (e.g. `physics` + `ideas`).
 | `…/book` | Interverti: cover, blurb, excerpt, buy links when live. FR first; EN page = "coming soon" |
 | `…/guidepour` | Djosh Sho author page (the in-universe "Guide pour ✳" column from the book); bio + fiction note + the Guide Pour entry list. Old guidepour.com / guidance4.com links redirect in (see open question #4) |
 | `…/music` | Accidental Orchestra (the game) story, YouTube embeds (FR channel on /fr, EN channel on /en); now: the channel link, a card to the game's page, the music posts |
-| `…/music/accidental-orchestra` | **Done** (`src/pages/[lang]/music/accidental-orchestra.astro`; the old `…/music/music-experiment-game` redirects, copy + video IDs in `src/data/music-game.ts`): the game's presentation page — "in development, not out yet" badge + status (coming to Steam, Windows, **no date printed**), the pitch, real in-game screenshots (per language: the stage + band, the Ideas tree, the MIDI player's pixel orchestra), what the game is, "procedural, not generative AI", features, 3 YouTube renders by the game's video pipeline (public-domain pieces, the "Music YouTube" channel), platform + languages, the licenses link. **Steam page coming** note in place of the wishlist button: set `steamUrl` in `src/data/music-game.ts` once the store page exists (and add the trailer then). The music door links it (a card). What the Steam page links back to. Slug = the game's name; the game repo links it too (wiki [[music-game-page]]: rename both together) |
+| `…/music/accidental-orchestra` | **Done** (`src/pages/[lang]/music/accidental-orchestra.astro`; the old `…/music/music-experiment-game` redirects, copy + video IDs in `src/data/music-game.ts`): the game's presentation page — "in development, not out yet" badge + status (coming to Steam, Windows, **no date printed**), the pitch, real in-game screenshots (per language: the stage + band, the Ideas tree, the MIDI player's pixel orchestra), what the game is, "procedural, not generative AI", features, 3 YouTube renders by the game's video pipeline (public-domain pieces, the "Music YouTube" channel), platform + languages, the licenses link. **Steam page coming** note in place of the wishlist button: set `steamUrl` in `src/data/music-game.ts` once the store page exists (and add the trailer then). The music door links it (a card). What the Steam page links back to. Slug = the game's name; the game repo links it too (rename both together) |
 | `…/music/licenses` | **Done** (`src/pages/[lang]/music/licenses.astro`): the game's free-software notices — GPL/LGPL components + source links, the 3-year written offer (obfuscated email), LGPL replaceability, content credits. **Every game build prints this URL: never move it** (it doesn't carry the game's name on purpose) |
 | `…/privacy` | **Done 2026-11-25** (`src/pages/[lang]/privacy.astro`): the privacy policy of the Google sign-in ("Music Experiment Game" consent screen, Cloud project "Music") that Martin's own scripts use to upload to his YouTube channels. Google needs its URL to keep the app out of Test mode (whose sign-ins expire after 7 days). **The consent screen links it: never move it** |
 | `…/blog` | Full stream + facet chips + Pagefind search (handles bilingual) |
@@ -128,11 +128,11 @@ Show both, clearly separated:
 ## Open questions
 
 1. ~~Linktree contents~~ **Resolved 2026-06-11**: extracted from saved pages — full
-   per-language socials table in `wiki/sources/profiles-and-channels.md` (X, Bluesky,
+   per-language socials table in `src/data/socials.ts` (X, Bluesky,
    YouTube, blogs all have FR+EN twins; Facebook is FR-only, Typeshare EN-only).
 2. ~~Physics preprint~~ **Resolved 2026-06-11**: Zenodo record
    https://zenodo.org/records/20482196 (DOI 10.5281/zenodo.20482196, paper + code,
-   v1.0.2) — details in `wiki/sources/physics-preprint.md`.
+   v1.0.2).
 3. **Domain registrar** — where does martingamsby.com DNS live (needed for cutover)?
 4. ~~**guidepour.com**~~ **Resolved 2026-06-17**: it's Martin's (a retired Grav
    site; the "Guide pour ✳" entries by the fictional Djosh Sho, from Interverti).
@@ -150,7 +150,7 @@ Show both, clearly separated:
    on any duplicate. The FR + EN books shared **9 slugs**; since the EN book is unprinted
    (mutable), those 9 were **renamed on the EN side** (e.g. tesla→nikola-tesla,
    web5→web-5-0) in the EN posts' aliases AND `en/book.draft.md`, so every slug is unique
-   and both languages land correct. See `wiki/concepts/guidepour-redirects.md`. Minor
+   and both languages land correct. Minor
    leftovers: the hidden `/crypto` article (not a book entry) and Coal Ton's bio.
 5. **Door wording** — current set is a proposal; Martin said "maybe other doors,
    not sure yet".

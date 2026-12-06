@@ -3,8 +3,8 @@ import type { IconName } from '../lib/icons';
 
 export type Social = { label: string; url: string; icon: IconName };
 
-// Source of truth: wiki/sources/profiles-and-channels.md (extracted from the
-// linktrees 2026-06-11). NO raw email anywhere — PLAN.md open question #6.
+// Extracted from the linktrees 2026-06-11.
+// NO raw email anywhere — PLAN.md open question #6.
 export const perLang: Record<Lang, Social[]> = {
   fr: [
     { label: 'YouTube', url: 'https://www.youtube.com/@MartinGamsby', icon: 'youtube' },
