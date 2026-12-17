@@ -7,11 +7,11 @@ aliases: [metropolis]
 tags: [Guidance For,Interverted (Novel),Fiction,Djosh Sho,Gamsblurb]
 ---
 
-Grand Metropolis: what a ridiculous name. Since the Great Renaming (always so original), names must correspond to what they actually are. To avoid false representations (in often misleading advertisements, especially). Obviously, only a few days after the event, some scammers found loopholes and we were back to square one, with a bonus of outlandish names.
+Grand Metropolis: what a ridiculous name. Since the Great Renaming (as original as "Grand Metropolis"), names have to match what things actually are. To prevent misrepresentation (mostly for ads, which so often lied). Obviously, only a few days after the event, some scammers found loopholes and we were back to square one, with god-awful names thrown in as a bonus.
 
-And we owe this brilliant idea to the United States. For starters, United States is a simple enough name, and it represents what it is. But the idea comes from Manhattan, where there's the largest urban grid. At least it was for a long time. This grid, where there were no street names. Just numbers and avenues. Thus, a simple street and avenue number, and you know where to find the place very easily, like on a Cartesian plane.
+And we owe that brilliant idea to the United States. For starters, United States is a simple enough name, and it says exactly what it is. But the idea comes from Manhattan, home to the largest urban grid. At least it was for a long time. A grid with no street names. Just numbers and avenues. So with just a street number and an avenue number, you can find any place very easily, like on a Cartesian plane.
 
-This Great Renaming gave its name to BrainView, the company I work for. No language restrictions in this Great Renaming. That's actually one of its flaws: some words from other languages are spelled like English, but mean something else in another language.
+The Great Renaming is where BrainView, the company I work for, got its name. There were no language restrictions in the Great Renaming. That's actually one of its flaws: some foreign words are spelled like English ones but mean something else.
 
 > (FICTION) Guidance for: * Grand Metropolitan * : taken from the novel **Interverti**
 
